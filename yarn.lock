@@ -1,0 +1,9 @@
+__metadata:
+  version: 8
+  cacheKey: 10
+
+"@rabby-wallet/rabby-bridge@npm:0.0.20":
+  version: 0.0.20
+  resolution: "@rabby-wallet/rabby-bridge@npm:0.0.20"
+  languageName: node
+  linkType: hard
