@@ -1,5 +1,7 @@
 {
   "name": "rabby-dependency-cooldown-test",
   "private": true,
-  "dependencies": {}
+  "dependencies": {
+    "@rabby-wallet/rabby-bridge": "0.0.20"
+  }
 }
