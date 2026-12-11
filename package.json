@@ -1,5 +1,7 @@
 {
   "name": "rabby-dependency-cooldown-test",
   "private": true,
-  "dependencies": {}
+  "dependencies": {
+    "mixpanel-react-native": "4.1.0"
+  }
 }

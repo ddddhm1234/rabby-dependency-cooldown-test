@@ -1,0 +1,9 @@
+__metadata:
+  version: 8
+  cacheKey: 10
+
+"mixpanel-react-native@npm:4.1.0":
+  version: 4.1.0
+  resolution: "mixpanel-react-native@npm:4.1.0"
+  languageName: node
+  linkType: hard
